@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Original art and commissions</title>
+  <meta name="description" content="Original art for sale, past work and commissions.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="bar">
+    <div class="brand" data-artist>Artist Name</div>
+    <nav><a href="#available">Available</a><a href="#past">Past work</a><a href="#commissions">Commissions</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="col">
+        <h1>Original art, made by hand</h1>
+        <p class="lead">Browse pieces available now, see past work, or commission something of your own.</p>
+        <div class="buttons">
+          <a class="btn dark" href="#available">View available art</a>
+          <a class="btn red" href="#commissions">Request a commission</a>
+        </div>
+      </div>
+      <div class="feature" id="featured"></div>
+    </section>
+    <section class="band" id="available">
+      <h2>Available now</h2>
+      <div class="grid sale" id="sale"></div>
+    </section>
+    <section class="band past" id="past">
+      <h2>Past work</h2>
+      <div class="grid small" id="gallery"></div>
+    </section>
+    <section class="commissions" id="commissions">
+      <div class="col">
+        <h2>Commissions</h2>
+        <p>Have an idea? Share the subject, size and timeline, and we will talk it through.</p>
+      </div>
+      <div class="col">
+        <ol><li>Send your idea</li><li>Agree on price and sketch</li><li>Receive your finished piece</li></ol>
+        <a class="btn red" data-mail="Commission request" href="#">Start a commission</a>
+      </div>
+    </section>
+  </main>
+  <footer><span data-artist>Artist Name</span> · <a data-mail="Hello" data-show-email href="#">Email</a></footer>
+  <script src="art.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
