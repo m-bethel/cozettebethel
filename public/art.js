@@ -1,8 +1,8 @@
 // EDIT THIS FILE to change your name, email and art. Keep the quotes and commas.
 // Picture files go in the "images" folder. Names must match exactly (capitals count).
 const SITE = {
-  artist: "Artist Name",
-  email: "you@yourdomain.com",
+  artist: "Cozette Bethel",
+  email: "art@cozettebethel.com",
 
   featured: { image: "images/featured.jpg", title: "Featured piece" },
 

@@ -1,6 +1,6 @@
 {
   // Change "art-site" to match your project name in Cloudflare
-  "name": "art-site",
+  "name": "cozettebethel",
   "compatibility_date": "2026-12-12",
   "assets": { "directory": "./public" }
 }
