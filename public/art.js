@@ -4,18 +4,20 @@ const SITE = {
   artist: "Cozette Bethel",
   email: "art@cozettebethel.com",
 
-  featured: { image: "images/featured.jpg", title: "Featured piece" },
+  featured: { image: "vacation_on_the_slopes.jpg", title: "Vacation on the Slopes" },
 
   forSale: [
-    { image: "images/artwork-1.jpg", title: "Piece title", details: "Medium, Size", price: "$ Price", sold: false },
-    { image: "images/artwork-2.jpg", title: "Piece title", details: "Medium, Size", price: "$ Price", sold: false },
-    { image: "images/artwork-3.jpg", title: "Piece title", details: "Medium, Size", price: "$ Price", sold: true },
+    { image: "images/jolly_red_gingerbread.jpg", title: "Jolly Red Gingerbread", details: "12 x 14in", price: "$ 85", sold: false },
+    { image: "images/cozy_cabin.jpg", title: "Cozy Cabin", details: "4 x 4in", price: "$ 40", sold: false },
+    { image: "images/old_red.jpg", title: "Old Red", details: "4 x 4in", price: "$ 40", sold: false },
+    { image: "images/paper_houses.jpg", title: "Paper Houses", details: "4 x 4in", price: "$ 40", sold: false },
+    { image: "images/quiet_morning.jpg", title: "Quiet Morning", details: "4 x 4in", price: "$ 40", sold: false },
   ],
 
   pastWork: [
-    { image: "images/past-1.jpg", title: "Past piece 1" },
-    { image: "images/past-2.jpg", title: "Past piece 2" },
-    { image: "images/past-3.jpg", title: "Past piece 3" },
-    { image: "images/past-4.jpg", title: "Past piece 4" },
+    { image: "images/vacation_on_the_slopes.jpg", title: "Vacation on the Slopes" },
+    { image: "images/Winters_Love.jpg", title: "Winter's Love" },
+    //{ image: "images/past-3.jpg", title: "Past piece 3" },
+    //{ image: "images/past-4.jpg", title: "Past piece 4" },
   ],
 };

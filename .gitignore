@@ -1,3 +1,4 @@
 # .gitignore for cozeetebethel website
 
 *.zip
+qr*
