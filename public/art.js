@@ -4,7 +4,7 @@ const SITE = {
   artist: "Cozette Bethel",
   email: "art@cozettebethel.com",
 
-  featured: { image: "vacation_on_the_slopes.jpg", title: "Vacation on the Slopes" },
+  featured: { image: "images/vacation_on_the_slopes.jpg", title: "Vacation on the Slopes" },
 
   forSale: [
     { image: "images/jolly_red_gingerbread.jpg", title: "Jolly Red Gingerbread", details: "12 x 14in", price: "$ 85", sold: false },
